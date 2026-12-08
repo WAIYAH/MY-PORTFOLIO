@@ -79,6 +79,13 @@ body.loading {
   overflow: hidden;
 }
 
+/* Slide-in elements (.reveal-right) start 40px to the right, which widened
+   narrow screens until they animated in. "clip" (not "hidden") keeps the
+   sticky photo column on the About page working. */
+main {
+  overflow-x: clip;
+}
+
 /* --- Typography --- */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Space Grotesk', sans-serif;
