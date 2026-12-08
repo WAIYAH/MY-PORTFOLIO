@@ -1,63 +1,65 @@
 {
   "index.html": {
     "path": "",
-    "title": "Lucky Nakola — Software Engineer & AI Innovator",
-    "description": "Lucky Nakola — Software Engineer & AI Innovator. Building intelligent solutions that drive real-world impact across Africa and beyond.",
-    "schemas": ["WebSite"],
+    "title": "Lucky Nakola | Software Engineer & AI Developer in Nairobi",
+    "description": "Lucky Nakola is a Nairobi software engineer and AI developer building full-stack web apps, WhatsApp AI tools and fast websites for businesses across Africa.",
+    "schemas": [],
     "priority": "1.0",
     "changefreq": "weekly"
   },
   "about.html": {
-    "path": "about.html",
-    "title": "About — Lucky Nakola",
-    "description": "About Lucky Nakola — a software engineer and AI innovator building full-stack and AI-driven solutions for African communities, and the founder of Nakola Expert Systems.",
-    "schemas": ["Organization"],
+    "path": "about",
+    "title": "About Lucky Nakola | Software Engineer & Founder of NES",
+    "description": "Meet Lucky Nakola, a Nairobi software engineer and AI innovator, founder of Nakola Expert Systems, building full-stack and AI solutions for African communities.",
+    "schemas": [
+      "ProfilePage"
+    ],
     "priority": "0.9",
     "changefreq": "monthly"
   },
   "expertise.html": {
-    "path": "expertise.html",
-    "title": "Expertise — Lucky Nakola",
-    "description": "Lucky Nakola's technical expertise — AI/ML, full-stack development, and the tools and methodologies used to build impactful software.",
+    "path": "expertise",
+    "title": "Technical Skills: Python, JavaScript & PHP | Lucky Nakola",
+    "description": "The languages and tools Lucky Nakola uses to ship software: Python, JavaScript, PHP, SQL and Tailwind CSS, plus his discover, design, develop, deliver process.",
     "schemas": [],
     "priority": "0.8",
     "changefreq": "monthly"
   },
   "projects.html": {
-    "path": "projects.html",
-    "title": "Projects — Lucky Nakola",
-    "description": "Lucky Nakola's project portfolio and case studies — AI tools, web applications, and community platforms that drive real-world impact.",
+    "path": "projects",
+    "title": "Projects & Case Studies | Lucky Nakola, Software Engineer",
+    "description": "Projects by Lucky Nakola: SpendHack, a WhatsApp AI finance assistant, a job application assistant, business websites and e-commerce stores, with live demos.",
     "ogImage": "/img/Spendhack.webp",
     "schemas": [],
     "priority": "0.9",
     "changefreq": "monthly"
   },
   "services.html": {
-    "path": "services.html",
-    "title": "Services & Pricing — Lucky Nakola",
-    "description": "Professional web development, design, and digital solutions by Lucky Nakola. Transparent pricing from Ksh 5,000. Based in Nairobi, Kenya.",
+    "path": "services",
+    "title": "Web Development Services & Pricing in Kenya | Lucky Nakola",
+    "description": "Website and web app development by Lucky Nakola in Nairobi, Kenya, with transparent pricing from Ksh 5,000, a project cost estimator and a clear process.",
     "schemas": [],
     "priority": "0.9",
     "changefreq": "monthly"
   },
   "insights.html": {
-    "path": "insights.html",
-    "title": "Insights — Lucky Nakola",
-    "description": "Technical insights, perspectives, and thought leadership from Lucky Nakola — on AI, software engineering, and building for impact.",
+    "path": "insights",
+    "title": "AI & Software Engineering Insights | Lucky Nakola, Nairobi",
+    "description": "Articles by Lucky Nakola on AI-first development in Africa, how he built the SpendHack WhatsApp chatbot, responsive design and lessons from shipping software.",
     "schemas": [],
     "priority": "0.7",
     "changefreq": "monthly"
   },
   "contact.html": {
-    "path": "contact.html",
-    "title": "Contact — Lucky Nakola",
-    "description": "Get in touch with Lucky Nakola — available for freelance projects, collaborations, and full-time opportunities.",
+    "path": "contact",
+    "title": "Contact Lucky Nakola | Hire a Software Engineer in Nairobi",
+    "description": "Contact Lucky Nakola for freelance web and AI projects, collaborations or full-time roles. Send a message, email or chat on WhatsApp; replies within 24 hours.",
     "schemas": [],
     "priority": "0.8",
     "changefreq": "yearly"
   },
   "404.html": {
-    "path": "404.html",
+    "path": "404",
     "title": "404 — Page Not Found | Lucky Nakola",
     "description": "The page you're looking for doesn't exist or has been moved.",
     "schemas": [],
@@ -65,33 +67,33 @@
     "excludeFromSitemap": true
   },
   "cv/view.html": {
-    "path": "cv/view.html",
-    "title": "Resume — Lucky Nakola",
-    "description": "Interactive resume of Lucky Nakola — Software Engineer, AI Innovator, full-stack developer based in Nairobi, Kenya.",
+    "path": "cv/view",
+    "title": "Lucky Nakola Resume | Software Engineer & AI Developer",
+    "description": "Interactive resume of Lucky Nakola, software engineer and AI innovator in Nairobi: full-stack web development, machine learning integration, education, skills.",
     "schemas": [],
     "priority": "0.8",
     "changefreq": "monthly"
   },
   "cv/download.html": {
-    "path": "cv/download.html",
-    "title": "Download CV — Lucky Nakola",
-    "description": "Download Lucky Nakola's resume in PDF format.",
+    "path": "cv/download",
+    "title": "Download Lucky Nakola's CV (PDF) | Software Engineer",
+    "description": "Download the CV of Lucky Nakola, a Nairobi software engineer and AI developer, as a PDF file, or open the printable version of his full resume in your browser.",
     "schemas": [],
     "priority": "0.7",
     "changefreq": "monthly"
   },
   "privacy.html": {
-    "path": "privacy.html",
-    "title": "Privacy Policy — Lucky Nakola",
-    "description": "Privacy policy for lucky.nakolaexpertsystems.com — what information is collected and how it's used.",
+    "path": "privacy",
+    "title": "Privacy Policy | Lucky Nakola, Software Engineer Portfolio",
+    "description": "Privacy policy for lucky.nakolaexpertsystems.com: what the contact form collects, how it is used, the third-party services involved and your rights.",
     "schemas": [],
     "priority": "0.2",
     "changefreq": "yearly"
   },
   "terms.html": {
-    "path": "terms.html",
-    "title": "Terms of Service — Lucky Nakola",
-    "description": "Terms of service for lucky.nakolaexpertsystems.com.",
+    "path": "terms",
+    "title": "Terms of Service | Lucky Nakola, Software Engineer Portfolio",
+    "description": "Terms of service for lucky.nakolaexpertsystems.com, covering content ownership, no warranty, external links, services and pricing, and the contact form.",
     "schemas": [],
     "priority": "0.2",
     "changefreq": "yearly"

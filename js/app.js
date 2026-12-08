@@ -30,22 +30,17 @@
   }
 
   // --- Page Loader ---
+  // Fade the loader out as soon as the DOM is ready. Waiting for window "load"
+  // kept the whole page behind a spinner until every image had downloaded
+  // (up to 3 s), which visitors and Core Web Vitals both feel as a slow page.
   function initLoader() {
     const loader = document.querySelector('.page-loader');
     if (!loader) return;
 
-    window.addEventListener('load', () => {
-      setTimeout(() => {
-        loader.classList.add('hidden');
-        document.body.classList.remove('loading');
-      }, 300);
-    });
-
-    // Fallback: force-hide after 3s
-    setTimeout(() => {
+    requestAnimationFrame(() => {
       loader.classList.add('hidden');
       document.body.classList.remove('loading');
-    }, 3000);
+    });
   }
 
   // --- Navbar Scroll Behavior ---
@@ -142,15 +137,11 @@
 
   // --- Counter Animation ---
   function initCounters() {
+    // The HTML already holds each final figure ("10+"), so crawlers, no-JS and
+    // reduced-motion visitors read the real number; the count-up starts from 0
+    // only on its first animation frame, once the figure is on screen.
     const counters = document.querySelectorAll('[data-count]');
-    if (!counters.length) return;
-
-    if (prefersReducedMotion()) {
-      counters.forEach(el => {
-        el.textContent = el.getAttribute('data-count');
-      });
-      return;
-    }
+    if (!counters.length || prefersReducedMotion()) return;
 
     const observer = new IntersectionObserver(
       entries => {
